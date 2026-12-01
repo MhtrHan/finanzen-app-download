@@ -1,11 +1,10 @@
 {
-  "version": "0.30.0",
-  "date": "2026-11-13",
+  "version": "0.31.0",
+  "date": "2026-12-01",
   "notes": [
-    "Neue Schnittstelle zum Übersetzungsmanagement (nur für den Herausgeber, unter Einstellungen → Übersetzungsmanagement)",
-    "Rechnungen aus dem Übersetzungsmanagement werden automatisch Einnahmen der Tätigkeit „Ermächtigter Übersetzer“ – bereits vorhandene Rechnungen mit gleicher Nummer werden zugeordnet, nicht doppelt angelegt",
-    "Stornierte Rechnungen stornieren auch die Einnahme",
-    "Der Zahlungseingang wird an das Übersetzungsmanagement zurückgemeldet",
-    "Der Abgleich läuft automatisch nach jedem Google-Drive-Abgleich"
+    "Neu: „Feedback / Fehler melden“ unter Einstellungen → Hilfe und in der Bedienanleitung – Fehler, Wünsche und Fragen per Google-Formular (auch auf Arabisch), Version und Gerät sind schon ausgefüllt",
+    "Bei Fehlermeldungen in der App gibt es jetzt den Knopf „Fehler melden“; der Fehlertext wird dabei zum Einfügen kopiert",
+    "Handy mit mehreren Google-Konten: Die Kontoauswahl erscheint beim Öffnen nur noch einmal statt zweimal",
+    "Mit App-Sperre kommt zuerst der Fingerabdruck, erst danach die Google-Anmeldung"
   ]
 }
