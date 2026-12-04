@@ -1,12 +1,11 @@
 {
-  "version": "0.32.0",
+  "version": "0.33.0",
   "date": "2026-12-04",
   "notes": [
-    "Neu: Homeoffice – in der Tätigkeit unter „Arbeitszeit“ einschalten („nur Homeoffice“ oder „gemischt“ mit Voreinstellung); je Dienst „Vor Ort“ oder „Homeoffice“ wählen, auch in Vorlagen und beim Planen der Woche",
-    "Die Homeoffice-Pauschale (2026: 6 € je Tag, höchstens 210 Tage) wird automatisch in der Steuerschätzung angesetzt; an Homeoffice-Tagen zählen keine Fahrtkosten, jeder Tag zählt nur einmal",
-    "Gemischte Tage (zuhause und vor Ort) zählen wie gesetzlich vorgesehen als Fahrt – mit Ausnahme „Kein anderer Arbeitsplatz vorhanden“ (z. B. Lehrkräfte)",
-    "Neue Kacheln unter „Zeiten“: „Homeoffice-Tage“ und „Tage vor Ort“ für Woche, Monat oder Jahr",
-    "Homeoffice-Tage fürs Studium lassen sich als einzelne Tage eintragen und werden nicht doppelt gezählt; die Pauschale je Jahr ist unter Einstellungen → Homeoffice-Pauschale änderbar",
-    "Neues App-Logo"
+    "Neu: Erinnerung an Resturlaub – in der Tätigkeit beim Urlaubsanspruch einschalten, Frist wählen (Jahresende, 31. März des Folgejahres oder eigenes Datum), ab wann und wie oft erinnert wird",
+    "Urlaub mit Übertrag: Jedes Jahr behält seinen Anspruch, der Rest gilt bis zur Frist und wird zuerst verbraucht; Anzeige „Rest aus dem Vorjahr“ unter Zeiten und in der Resturlaub-Kachel",
+    "Erinnert wird nur, wenn noch Urlaub weder eingetragen noch geplant ist – mit „Später“, „Urlaub eintragen“ und „Dieses Jahr nicht mehr“",
+    "Neue Einnahmearten bei Beschäftigungen: „Prämie/Bonus“ und „Sonstige Sonderzahlung“ – mit geschätztem Netto (Lohnsteuer als sonstiger Bezug, Sozialabgaben als Einmalzahlung) und „Als Netto übernehmen“",
+    "Schalter „steuer- und beitragsfrei“ für Einmalzahlungen, z. B. Gutscheine – zählen dann nicht zum Arbeitslohn"
   ]
 }
