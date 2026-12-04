@@ -1,10 +1,12 @@
 {
-  "version": "0.31.0",
-  "date": "2026-12-01",
+  "version": "0.32.0",
+  "date": "2026-12-04",
   "notes": [
-    "Neu: „Feedback / Fehler melden“ unter Einstellungen → Hilfe und in der Bedienanleitung – Fehler, Wünsche und Fragen per Google-Formular (auch auf Arabisch), Version und Gerät sind schon ausgefüllt",
-    "Bei Fehlermeldungen in der App gibt es jetzt den Knopf „Fehler melden“; der Fehlertext wird dabei zum Einfügen kopiert",
-    "Handy mit mehreren Google-Konten: Die Kontoauswahl erscheint beim Öffnen nur noch einmal statt zweimal",
-    "Mit App-Sperre kommt zuerst der Fingerabdruck, erst danach die Google-Anmeldung"
+    "Neu: Homeoffice – in der Tätigkeit unter „Arbeitszeit“ einschalten („nur Homeoffice“ oder „gemischt“ mit Voreinstellung); je Dienst „Vor Ort“ oder „Homeoffice“ wählen, auch in Vorlagen und beim Planen der Woche",
+    "Die Homeoffice-Pauschale (2026: 6 € je Tag, höchstens 210 Tage) wird automatisch in der Steuerschätzung angesetzt; an Homeoffice-Tagen zählen keine Fahrtkosten, jeder Tag zählt nur einmal",
+    "Gemischte Tage (zuhause und vor Ort) zählen wie gesetzlich vorgesehen als Fahrt – mit Ausnahme „Kein anderer Arbeitsplatz vorhanden“ (z. B. Lehrkräfte)",
+    "Neue Kacheln unter „Zeiten“: „Homeoffice-Tage“ und „Tage vor Ort“ für Woche, Monat oder Jahr",
+    "Homeoffice-Tage fürs Studium lassen sich als einzelne Tage eintragen und werden nicht doppelt gezählt; die Pauschale je Jahr ist unter Einstellungen → Homeoffice-Pauschale änderbar",
+    "Neues App-Logo"
   ]
 }
