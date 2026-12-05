@@ -1,11 +1,10 @@
 {
-  "version": "0.33.0",
-  "date": "2026-12-04",
+  "version": "0.34.0",
+  "date": "2026-12-05",
   "notes": [
-    "Neu: Erinnerung an Resturlaub – in der Tätigkeit beim Urlaubsanspruch einschalten, Frist wählen (Jahresende, 31. März des Folgejahres oder eigenes Datum), ab wann und wie oft erinnert wird",
-    "Urlaub mit Übertrag: Jedes Jahr behält seinen Anspruch, der Rest gilt bis zur Frist und wird zuerst verbraucht; Anzeige „Rest aus dem Vorjahr“ unter Zeiten und in der Resturlaub-Kachel",
-    "Erinnert wird nur, wenn noch Urlaub weder eingetragen noch geplant ist – mit „Später“, „Urlaub eintragen“ und „Dieses Jahr nicht mehr“",
-    "Neue Einnahmearten bei Beschäftigungen: „Prämie/Bonus“ und „Sonstige Sonderzahlung“ – mit geschätztem Netto (Lohnsteuer als sonstiger Bezug, Sozialabgaben als Einmalzahlung) und „Als Netto übernehmen“",
-    "Schalter „steuer- und beitragsfrei“ für Einmalzahlungen, z. B. Gutscheine – zählen dann nicht zum Arbeitslohn"
+    "Tätigkeit bearbeiten neu gestaltet: zuerst eine Übersicht der Bereiche mit kurzer Zusammenfassung (Grunddaten, Vergütung, Urlaub, Zahlungseingang, Fahrtkosten & Homeoffice, Arbeitszeit, Steuer) – ein Tipp öffnet den Bereich",
+    "Am PC: Bereiche links, der gewählte Bereich rechts – mit Feldern und Unterabschnitten nebeneinander über die ganze Breite",
+    "Erklärungen als kleines ⓘ zum Antippen, selten benötigte Einstellungen unter „Weitere Optionen“",
+    "Auswahllisten in der ganzen App lassen sich nicht mehr überschreiben – nur noch auswählen"
   ]
 }
