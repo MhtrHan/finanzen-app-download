@@ -1,10 +1,10 @@
 {
-  "version": "0.34.0",
-  "date": "2026-12-05",
+  "version": "0.35.0",
+  "date": "2026-12-15",
   "notes": [
-    "Tätigkeit bearbeiten neu gestaltet: zuerst eine Übersicht der Bereiche mit kurzer Zusammenfassung (Grunddaten, Vergütung, Urlaub, Zahlungseingang, Fahrtkosten & Homeoffice, Arbeitszeit, Steuer) – ein Tipp öffnet den Bereich",
-    "Am PC: Bereiche links, der gewählte Bereich rechts – mit Feldern und Unterabschnitten nebeneinander über die ganze Breite",
-    "Erklärungen als kleines ⓘ zum Antippen, selten benötigte Einstellungen unter „Weitere Optionen“",
-    "Auswahllisten in der ganzen App lassen sich nicht mehr überschreiben – nur noch auswählen"
+    "Zeitkonto: Regeln für Über- und Minusstunden gelten jetzt ab einem Monat – beim Ändern fragt die App „ab diesem Monat, ab Januar, von Anfang an oder ab einem anderen Monat“; frühere Monate und Jahre bleiben nach der damaligen Regel abgerechnet",
+    "Vor dem Übernehmen zeigt die App, wie sich Stand, Auszahlungen und Abzüge ändern",
+    "Frühere Regel-Zeiträume lassen sich auswählen, ändern, im Beginn verschieben oder löschen; „Ausgleich buchen“ bleibt wie bisher",
+    "Zeitkonto-Seite aufgeräumt: Felder am PC nebeneinander, Erklärung als ⓘ, „0,00 €“ statt „-0,00 €“, Feldnamen vollständig lesbar"
   ]
 }
