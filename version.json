@@ -1,10 +1,10 @@
 {
-  "version": "0.35.0",
-  "date": "2026-12-15",
+  "version": "0.36.0",
+  "date": "2026-12-16",
   "notes": [
-    "Zeitkonto: Regeln für Über- und Minusstunden gelten jetzt ab einem Monat – beim Ändern fragt die App „ab diesem Monat, ab Januar, von Anfang an oder ab einem anderen Monat“; frühere Monate und Jahre bleiben nach der damaligen Regel abgerechnet",
-    "Vor dem Übernehmen zeigt die App, wie sich Stand, Auszahlungen und Abzüge ändern",
-    "Frühere Regel-Zeiträume lassen sich auswählen, ändern, im Beginn verschieben oder löschen; „Ausgleich buchen“ bleibt wie bisher",
-    "Zeitkonto-Seite aufgeräumt: Felder am PC nebeneinander, Erklärung als ⓘ, „0,00 €“ statt „-0,00 €“, Feldnamen vollständig lesbar"
+    "Einstellungen am PC: links die Liste aller Bereiche, rechts öffnet sich der gewählte Bereich – ohne Seitenwechsel",
+    "„Bereiche ein- und ausblenden“ als eigener Punkt, die Liste der Einstellungen ist dadurch kürzer",
+    "Erklärungen in Einstellungen, Einnahmen und Ausgaben als kleines ⓘ zum Antippen; Seltenes unter „Weitere Optionen“ (z. B. Splitting, Beitragssätze)",
+    "Einnahme, Ausgabe, Fixkosten, Ratenzahlung und Kfz-Kosten nutzen am PC die volle Breite – Felder und Abschnitte nebeneinander"
   ]
 }
