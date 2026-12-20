@@ -1,11 +1,10 @@
 {
-  "version": "0.39.0",
+  "version": "0.40.0",
   "date": "2026-12-20",
   "notes": [
-    "Zeiten: Monatsübersicht je Tätigkeit mit großen Werten (Ist, Soll, Differenz, Zeitkonto bzw. Stunden, Tage, Honorar, Fahrtkosten) – Einzelheiten aufklappbar",
-    "Neue Wochenansicht (Liste · Woche · Monat): startet in der aktuellen Woche, Wochen vor/zurück, Eintrag antippen zum Bearbeiten",
-    "Schnell eintragen: zuletzt benutzte Vorlagen zuerst; Warnung bei sich überschneidenden Diensten mit „Trotzdem speichern“ und „für diesen Tag nicht mehr warnen“",
-    "Einnahmen: Suche über alle Jahre (Rechnungsnummer, Notiz, Betrag …), mehrere auswählen und gemeinsam als erhalten markieren, überfällige Zahlungen farbig hervorgehoben",
-    "Betriebe beim Finanzamt: mehrere freiberufliche Tätigkeiten zu einem Betrieb zusammenfassen – getrennt einstellbar für Ausfüllhilfe & Export, Steuerschätzung und Auswertung (Gewinn je Betrieb)"
+    "Steuer auf 0 €: Die Steuer-Seite zeigt, wie viel Betriebsausgaben bzw. Werbungskosten bis Jahresende nötig wären, damit die Steuer oder die Nachzahlung auf 0 € sinkt – mit Ersparnis je 100 € und Hinweis, wenn es nur mit Verlust geht",
+    "Was-wäre-wenn-Regler: Betrag schieben und sofort neue Steuer, Nachzahlung/Erstattung und Ersparnis sehen",
+    "Ansicht Gesamt oder je Tätigkeit/Betrieb; Ziele unter Einstellungen → Steuer & Sozialversicherung (automatisch nach deinen Tätigkeiten oder fest)",
+    "Steuer-Kachel zeigt den nötigen Betrag; Hinweise zur 800-€-Grenze und „bis 31.12. bezahlen“"
   ]
 }
