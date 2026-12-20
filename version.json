@@ -1,10 +1,9 @@
 {
-  "version": "0.40.0",
+  "version": "0.40.1",
   "date": "2026-12-20",
   "notes": [
-    "Steuer auf 0 €: Die Steuer-Seite zeigt, wie viel Betriebsausgaben bzw. Werbungskosten bis Jahresende nötig wären, damit die Steuer oder die Nachzahlung auf 0 € sinkt – mit Ersparnis je 100 € und Hinweis, wenn es nur mit Verlust geht",
-    "Was-wäre-wenn-Regler: Betrag schieben und sofort neue Steuer, Nachzahlung/Erstattung und Ersparnis sehen",
-    "Ansicht Gesamt oder je Tätigkeit/Betrieb; Ziele unter Einstellungen → Steuer & Sozialversicherung (automatisch nach deinen Tätigkeiten oder fest)",
-    "Steuer-Kachel zeigt den nötigen Betrag; Hinweise zur 800-€-Grenze und „bis 31.12. bezahlen“"
+    "Kacheln verschieben am Handy repariert: Nach langem Druck (oder am Kreuz-Symbol) folgt die Kachel wieder dem Finger und wird beim Loslassen abgelegt – nichts bleibt mehr hängen",
+    "Bearbeiten beenden bricht ein laufendes Verschieben ab, statt die Kachel zu versetzen",
+    "Kachel „Soll / Ist im Monat“: Name wird am Handy nicht mehr mitten im Wort umgebrochen"
   ]
 }
