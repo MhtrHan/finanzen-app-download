@@ -1,12 +1,10 @@
 {
-  "version": "0.37.0",
+  "version": "0.38.0",
   "date": "2026-12-20",
   "notes": [
-    "Zeitkonto: neue Buchungen „Überstunden abgegolten (ohne Betrag)“ (z. B. mit einer Prämie), „Minusstunden ausgeglichen (ohne Betrag)“ und „Monatslohn entfällt“",
-    "Zeitkonto: Verlauf als Diagramm; eigene Buchungen farbig markiert, antippen zum Ändern oder Löschen; Höchstübertrag verständlich erklärt",
-    "Ausgaben: Kategorien lassen sich auf Jahre begrenzen („Gültig ab“ / „bis“)",
-    "Verträge & Versicherungen: übersichtlicheres Formular mit mehr Abstand, am PC Felder nebeneinander",
-    "Vorschau Abbuchungen: Warnung, wenn „bis einschließlich“ vor „Stand am“ liegt (mit „Daten tauschen“)",
-    "Vorschau Abbuchungen: erwartete Zahlung aus Arbeitszeiten auch nach dem Zeitraum sichtbar, Zahlungseingang je Tätigkeit einstellbar, später geplante Dienste eines schon abgerechneten Monats zählen als Rest"
+    "Kacheln neu (Übersicht, Zeiten, Einnahmen, Ausgaben, Auswertung): vorne nur Titel, großer Wert und eine Zeile – antippen dreht die Kachel um, die Rückseite zeigt Zusatzinfos in normaler Schrift, „Mehr ›“ öffnet ein Detail-Fenster mit allen Infos und Aktionen",
+    "Kachel einstellen (⚙): Tätigkeit, Zeitraum (Woche, Monat, Jahr, frei) und eigener Titel je Kachel, mit Vorschau – z. B. „Tage vor Ort“ nur für eine Tätigkeit im Jahr 2026",
+    "Anordnen verbessert: ganze Kachel ziehen (Handy: lang drücken), gestrichelte Ziel-Vorschau, gleich große Kacheln tauschen die Plätze, Größe mit Anzeige, Pfeile/Pfeiltasten zum genauen Verschieben, Rückgängig und Abbrechen",
+    "Steuer-Kachel zeigt die voraussichtliche Nachzahlung oder Erstattung, wenn Lohnsteuer einbehalten wurde; Prognose-Kachel mit Aufschlüsselung"
   ]
 }
