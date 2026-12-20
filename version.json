@@ -1,10 +1,11 @@
 {
-  "version": "0.38.0",
+  "version": "0.39.0",
   "date": "2026-12-20",
   "notes": [
-    "Kacheln neu (Übersicht, Zeiten, Einnahmen, Ausgaben, Auswertung): vorne nur Titel, großer Wert und eine Zeile – antippen dreht die Kachel um, die Rückseite zeigt Zusatzinfos in normaler Schrift, „Mehr ›“ öffnet ein Detail-Fenster mit allen Infos und Aktionen",
-    "Kachel einstellen (⚙): Tätigkeit, Zeitraum (Woche, Monat, Jahr, frei) und eigener Titel je Kachel, mit Vorschau – z. B. „Tage vor Ort“ nur für eine Tätigkeit im Jahr 2026",
-    "Anordnen verbessert: ganze Kachel ziehen (Handy: lang drücken), gestrichelte Ziel-Vorschau, gleich große Kacheln tauschen die Plätze, Größe mit Anzeige, Pfeile/Pfeiltasten zum genauen Verschieben, Rückgängig und Abbrechen",
-    "Steuer-Kachel zeigt die voraussichtliche Nachzahlung oder Erstattung, wenn Lohnsteuer einbehalten wurde; Prognose-Kachel mit Aufschlüsselung"
+    "Zeiten: Monatsübersicht je Tätigkeit mit großen Werten (Ist, Soll, Differenz, Zeitkonto bzw. Stunden, Tage, Honorar, Fahrtkosten) – Einzelheiten aufklappbar",
+    "Neue Wochenansicht (Liste · Woche · Monat): startet in der aktuellen Woche, Wochen vor/zurück, Eintrag antippen zum Bearbeiten",
+    "Schnell eintragen: zuletzt benutzte Vorlagen zuerst; Warnung bei sich überschneidenden Diensten mit „Trotzdem speichern“ und „für diesen Tag nicht mehr warnen“",
+    "Einnahmen: Suche über alle Jahre (Rechnungsnummer, Notiz, Betrag …), mehrere auswählen und gemeinsam als erhalten markieren, überfällige Zahlungen farbig hervorgehoben",
+    "Betriebe beim Finanzamt: mehrere freiberufliche Tätigkeiten zu einem Betrieb zusammenfassen – getrennt einstellbar für Ausfüllhilfe & Export, Steuerschätzung und Auswertung (Gewinn je Betrieb)"
   ]
 }
