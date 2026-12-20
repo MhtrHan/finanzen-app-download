@@ -1,9 +1,11 @@
 {
-  "version": "0.40.1",
+  "version": "0.40.2",
   "date": "2026-12-20",
   "notes": [
-    "Kacheln verschieben am Handy repariert: Nach langem Druck (oder am Kreuz-Symbol) folgt die Kachel wieder dem Finger und wird beim Loslassen abgelegt – nichts bleibt mehr hängen",
-    "Bearbeiten beenden bricht ein laufendes Verschieben ab, statt die Kachel zu versetzen",
-    "Kachel „Soll / Ist im Monat“: Name wird am Handy nicht mehr mitten im Wort umgebrochen"
+    "Betriebe in der Ausfüllhilfe: Jeder Beleg erscheint nur noch einmal mit vollem Betrag (z. B. Arbeitsmittel, Abos) statt anteilig je Tätigkeit",
+    "Anlage N: Gesamtzahl der Homeoffice-Tage bzw. Arbeitstage und Kilometer direkt neben Homeoffice-Pauschale und Fahrtkosten",
+    "Versicherungsbeiträge (z. B. Krankenversicherung, Zahnzusatzversicherung) zählen nicht mehr als Krankheitskosten, sondern zum Vorsorgeaufwand; neu: „Steuerlich zuordnen“ je Ausgabe",
+    "Höchstbetrag Vorsorgeaufwand verständlicher beschriftet, mit Hinweis „2.800 € prüfen“ bei selbst gezahlter studentischer Krankenversicherung",
+    "Vorschau Abbuchungen: Rechnung ohne Leistungszeitraum (bis zum 20. ausgestellt) zählt für den Vormonat; Grund wird angezeigt, wenn nichts offen ist; fester Monatslohn erscheint wieder (Prämien zählen nicht als Lohn, Zahlung im Folgemonat berücksichtigt)"
   ]
 }
