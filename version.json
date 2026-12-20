@@ -1,10 +1,12 @@
 {
-  "version": "0.36.0",
-  "date": "2026-12-16",
+  "version": "0.37.0",
+  "date": "2026-12-20",
   "notes": [
-    "Einstellungen am PC: links die Liste aller Bereiche, rechts öffnet sich der gewählte Bereich – ohne Seitenwechsel",
-    "„Bereiche ein- und ausblenden“ als eigener Punkt, die Liste der Einstellungen ist dadurch kürzer",
-    "Erklärungen in Einstellungen, Einnahmen und Ausgaben als kleines ⓘ zum Antippen; Seltenes unter „Weitere Optionen“ (z. B. Splitting, Beitragssätze)",
-    "Einnahme, Ausgabe, Fixkosten, Ratenzahlung und Kfz-Kosten nutzen am PC die volle Breite – Felder und Abschnitte nebeneinander"
+    "Zeitkonto: neue Buchungen „Überstunden abgegolten (ohne Betrag)“ (z. B. mit einer Prämie), „Minusstunden ausgeglichen (ohne Betrag)“ und „Monatslohn entfällt“",
+    "Zeitkonto: Verlauf als Diagramm; eigene Buchungen farbig markiert, antippen zum Ändern oder Löschen; Höchstübertrag verständlich erklärt",
+    "Ausgaben: Kategorien lassen sich auf Jahre begrenzen („Gültig ab“ / „bis“)",
+    "Verträge & Versicherungen: übersichtlicheres Formular mit mehr Abstand, am PC Felder nebeneinander",
+    "Vorschau Abbuchungen: Warnung, wenn „bis einschließlich“ vor „Stand am“ liegt (mit „Daten tauschen“)",
+    "Vorschau Abbuchungen: erwartete Zahlung aus Arbeitszeiten auch nach dem Zeitraum sichtbar, Zahlungseingang je Tätigkeit einstellbar, später geplante Dienste eines schon abgerechneten Monats zählen als Rest"
   ]
 }
